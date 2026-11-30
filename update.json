@@ -1,8 +1,8 @@
 {
-  "version": "2.31.541.0",
-  "build": 23641000,
-  "file": "FIRE_DIRECTION_LAB_v2.31.541.0.html",
-  "sha256": "5ea5515801cabca171519c273c5046b6fa2d8b5e62d938ceea06b6811f0b9814",
-  "notes": "FIRE DIRECTION LAB v2.31.541.0",
+  "version": "2.31.542.0",
+  "build": 23642000,
+  "file": "FIRE_DIRECTION_LAB_v2.31.542.0.html",
+  "sha256": "962514efd357f0a88f3d8614822e167ea320e2700bc64a3d4f0fb6199091cd3a",
+  "notes": "FIRE DIRECTION LAB v2.31.542.0",
   "mandatory": false
 }
